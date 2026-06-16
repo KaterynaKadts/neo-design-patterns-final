@@ -1,0 +1,27 @@
+{
+  "name": "neo-design-patterns-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev": "vite",
+  "build": "tsc && vite build",
+  "preview": "vite preview"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KaterynaKadts/neo-design-patterns-final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KaterynaKadts/neo-design-patterns-final/issues"
+  },
+  "homepage": "https://github.com/KaterynaKadts/neo-design-patterns-final#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  }
+}
